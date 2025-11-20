@@ -1,0 +1,22 @@
+You :hey
+Chatbot :Hey i am chatbot.h How can i help you?
+You :how are you
+Chatbot :Yes i am fine and you.
+You :i am also fine 
+Chatbot :I am Not Understanding your languages.
+You :C:\Users\khana\AppData\Local\Microsoft\WindowsApps\python3.13.exe "d:/Project_1_Basic Chatbot Using Python/Chatbot without api billing.py"
+Chatbot :I am Not Understanding your languages.
+You :haha
+Chatbot :I am Not Understanding your languages.
+You :haha
+Chatbot :I am Not Understanding your languages.
+
+ Sir you have not buy and api for AI generated text 
+You :C:\Users\khana\AppData\Local\Microsoft\WindowsApps\python3.13.exe "d:/Project_1_Basic Chatbot Using Python/Chatbot without api billing.py"
+Chatbot :I am Not Understanding your languages.
+
+ Sir you have not buy and api for AI generated text 
+You :hahah
+Chatbot :I am Not Understanding your languages.
+
+ Sir you have not buy and api for AI generated text 
